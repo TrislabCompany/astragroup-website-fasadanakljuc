@@ -1,0 +1,9 @@
+{
+  "block": 16,
+  "ports": {
+    "app": 21600,
+    "app_dev": 21606,
+    "app_preview": 21608,
+    "inspector": 21621
+  }
+}
